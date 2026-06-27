@@ -1,0 +1,5 @@
+country_code = {'South Korea' : '0091',
+                'Philipines' : '0025',
+                'Argentina' : '00977'}
+print(country_code.get('South Korea', 'Not Fround'))
+print(country_code.get('China', 'Not Fround'))
